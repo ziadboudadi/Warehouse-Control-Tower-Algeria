@@ -1,0 +1,44 @@
+# API + PostgreSQL stack. Use together with the main file:
+#   docker compose -f docker-compose.yml -f docker-compose.api.yml up --build
+# Needs a .env file (see .env.example). The database is NOT published on the host.
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: wct-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: picking
+      POSTGRES_DB: picking
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env (letters and digits only)}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U picking -d picking"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build: .
+    image: picking-route:latest
+    container_name: wct-api
+    restart: unless-stopped
+    command: ["uvicorn", "api.main:create_app", "--factory", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      DATABASE_URL: postgresql+psycopg2://picking:${POSTGRES_PASSWORD}@db:5432/picking
+      API_KEYS: ${API_KEYS:?Set API_KEYS in .env (each key at least 16 characters)}
+      ENABLE_DOCS: ${ENABLE_DOCS:-0}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"      # reachable from this machine only
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+
+volumes:
+  pgdata:

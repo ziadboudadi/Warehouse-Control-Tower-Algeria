@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#0f44a4"
+backgroundColor = "#f1f7fe"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0b1f4d"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#00215d"
+secondaryBackgroundColor = "#0f3a8f"
+textColor = "#ffffff"
+primaryColor = "#2588fe"
+
+[server]
+headless = true
+maxUploadSize = 50
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false

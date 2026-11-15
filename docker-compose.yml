@@ -1,0 +1,10 @@
+services:
+  picking-route:
+    build: .
+    image: picking-route:latest
+    container_name: picking-route
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
+    # environment:
+    #   - ENABLE_DB_TAB=0   # set to 0 on any server reachable from the internet
