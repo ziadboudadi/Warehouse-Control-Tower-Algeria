@@ -1,0 +1,9 @@
+{
+  "name": "warehouse-control-tower-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Reserved SPA workspace; the existing Streamlit application remains the active UI.",
+  "scripts": {
+    "start": "echo Frontend SPA has not been scaffolded yet"
+  }
+}

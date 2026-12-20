@@ -1,16 +1,25 @@
 [theme]
-base = "light"
-primaryColor = "#0f44a4"
-backgroundColor = "#f1f7fe"
-secondaryBackgroundColor = "#ffffff"
-textColor = "#0b1f4d"
-font = "sans serif"
+base = "dark"
+primaryColor = "#ff6b2c"
+backgroundColor = "#101416"
+secondaryBackgroundColor = "#1a2023"
+textColor = "#f3f5f4"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'Bricolage Grotesque':https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&display=swap"
+borderColor = "#30393d"
+baseRadius = "medium"
+buttonRadius = "medium"
+showWidgetBorder = true
+showSidebarBorder = true
+chartCategoricalColors = ["#ff6b2c", "#4bb3d3", "#f4bd65", "#65c49b", "#b393d3", "#ec6e6e"]
+chartSequentialColors = ["#1a2023", "#263034", "#344246", "#41565c", "#4f6c74", "#4b879c", "#4bb3d3", "#6bc5df", "#9bd9ea", "#d8f3f8"]
 
 [theme.sidebar]
-backgroundColor = "#00215d"
-secondaryBackgroundColor = "#0f3a8f"
-textColor = "#ffffff"
-primaryColor = "#2588fe"
+backgroundColor = "#12191c"
+secondaryBackgroundColor = "#20292d"
+textColor = "#f3f5f4"
+borderColor = "#30393d"
+primaryColor = "#ff6b2c"
 
 [server]
 headless = true
