@@ -2,9 +2,8 @@
 
 Floor = the picking zone (alleys and depth from the layout). Tower height and colour = order lines picked at that location.
 The orange line = the route of one wave (features.nn_route). Nothing here is decorative data."""
-import sys
 
-sys.path.insert(0, "/mnt/user-data/outputs")
+
 import numpy as np
 import features as ft
 
@@ -34,8 +33,8 @@ def iso_warehouse_svg(df, y_low, y_high, wave_orders=10, scale=5.4):
         return ((u - v) * C * scale, (u + v) * S5 * scale - z * scale)
 
     corners = [P(-4, -4), P(Umax, -4), P(Umax, V + 4), P(-4, V + 4)]
-    minx, maxx = min(c[0] for c in corners) - 24, max(c[0] for c in corners) + 24
-    miny, maxy = min(c[1] for c in corners) - zmax * scale - 40, max(c[1] for c in corners) + 70
+    minx, maxx = min(c[0] for c in corners) - 70, max(c[0] for c in corners) + 24
+    miny, maxy = min(c[1] for c in corners) - zmax * scale - 40, max(c[1] for c in corners) + 90
     W, H = maxx - minx, maxy - miny
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{minx:.0f} {miny:.0f} {W:.0f} {H:.0f}" width="100%" role="img" '
            f'aria-label="Isometric view of the picking zone: tower height shows order lines picked per location">'
@@ -85,6 +84,8 @@ def iso_warehouse_svg(df, y_low, y_high, wave_orders=10, scale=5.4):
 
     def chip(px, py, title, value, color):
         w = max(96, 7.4 * max(len(title), len(value)) + 24)
+        px = min(max(px, minx + w / 2 + 6), maxx - w / 2 - 6)          # a chip is never clipped by the frame
+        py = min(max(py, miny + 46), maxy - 6)
         out.append(f'<g filter="url(#sh)"><rect x="{px - w / 2:.1f}" y="{py - 40:.1f}" width="{w:.0f}" height="38" rx="12" fill="#fff" fill-opacity=".92"/>'
                    f'<circle cx="{px - w / 2 + 14:.1f}" cy="{py - 21:.1f}" r="5" fill="{color}"/>'
                    f'<text x="{px - w / 2 + 26:.1f}" y="{py - 24:.1f}" font-size="10.5" fill="#5b6f9a" font-family="Inter,Arial,sans-serif">{title}</text>'
@@ -93,7 +94,7 @@ def iso_warehouse_svg(df, y_low, y_high, wave_orders=10, scale=5.4):
     hx, hy = P(hot[0], hot[1], hot[2] + 1)
     chip(hx, hy - 6, "Busiest location", f"{hot[3]:,} lines picked", ORANGE)
     dx, dy = P(-1.5, V - .5, 3.4)
-    chip(dx, dy - 4, "Depot", "route starts here", NAVY)
+    chip(dx + 30, dy + 52, "Depot", "route starts here", NAVY)
     alley = loc.groupby("x")["n"].sum().idxmax()
     ax_, ay_ = P(alley, 0, 1.0)
     chip(ax_, ay_ - 4, "Busiest alley", f"x = {alley:.1f} m · {int(loc.groupby('x')['n'].sum().max()):,} lines", "#2a6fdb")
