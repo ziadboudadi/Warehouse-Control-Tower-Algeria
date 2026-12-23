@@ -17,9 +17,9 @@ RUN --mount=type=cache,target=/root/.cache/uv \
 # --- Stage 2: runtime image (no uv, no build tools) ---------------------------
 FROM python:3.12-slim-bookworm
 
-LABEL org.opencontainers.image.title="picking-route" \
-      org.opencontainers.image.description="Warehouse order batching & picking-route optimisation Streamlit app" \
-      org.opencontainers.image.source="https://github.com/samirsaci/picking-route" \
+LABEL org.opencontainers.image.title="warehouse-control-tower" \
+      org.opencontainers.image.description="Warehouse operations decision-support app: order batching, slotting, labour planning and KPIs" \
+      org.opencontainers.image.source="https://github.com/ziadboudadi/warehouse-control-tower" \
       org.opencontainers.image.licenses="MIT"
 
 # Run as an unprivileged user
