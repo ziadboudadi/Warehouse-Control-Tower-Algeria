@@ -24,7 +24,7 @@ The project focuses on five main areas:
 
 ### Application Preview
 
-\<p align="center">   \<img src="docs/images/dashboard.png" width="100%" alt="Warehouse Control Tower Dashboard"> \</p> \<p align="center">\<em>Figure 1 — Warehouse Control Tower: Main application dashboard.\</em>\</p>
+<p align="center">   <img src="docs/images/dashboard.png" width="100%" alt="Warehouse Control Tower Dashboard"> </p> <p align="center"><em>Figure 1 — Warehouse Control Tower: Main application dashboard.</em></p>
 
 ## 🧩 Application Features
 
@@ -59,7 +59,7 @@ Each order line is linked to a storage location, allowing the model to calculate
 
 Warehouse layout and storage locations used in the picking simulation.
 
-\<p align="center">   \<img src="docs/images/warehouse-map2.png" width="100%" alt="Warehouse Layout and Picking Locations"> \</p> \<p align="center">\<em>Figure 2 — Warehouse layout and storage locations used in the picking simulation.\</em>\</p>
+<p align="center">   <img src="docs/images/warehouse-map2.png" width="100%" alt="Warehouse Layout and Picking Locations"> </p> <p align="center"><em>Figure 2 — Warehouse layout and storage locations used in the picking simulation.</em></p>
 
 ### 3. Simulation Methodology
 
@@ -75,20 +75,20 @@ For each strategy, the simulation evaluates picking waves and their impact on op
 
 **Order Batching Simulation**
 
-\<p align="center">
-&#x20; \<img src="static/img/batch_function_1.png" width="100%" alt="Order Batching Function 1">
-\</p>
-\<p align="center">\<em>Figure 3 — Order Batching Function: First implementation.\</em>\</p>
+<p align="center">
+&#x20; <img src="static/img/batch_function_1.png" width="100%" alt="Order Batching Function 1">
+</p>
+<p align="center"><em>Figure 3 — Order Batching Function: First implementation.</em></p>
 
-\<p align="center">
-&#x20; \<img src="static/img/batch_function_2.png" width="100%" alt="Order Batching Function 2">
-\</p>
-\<p align="center">\<em>Figure 4 — Order Batching Function: Batch generation process.\</em>\</p>
+<p align="center">
+&#x20; <img src="static/img/batch_function_2.png" width="100%" alt="Order Batching Function 2">
+</p>
+<p align="center"><em>Figure 4 — Order Batching Function: Batch generation process.</em></p>
 
-\<p align="center">
-&#x20; \<img src="docs/images/wave-planner1.png" width="100%" alt="Order Batching Simulation">
-\</p>
-\<p align="center">\<em>Figure 5 — Order batching and wave planning simulation.\</em>\</p>
+<p align="center">
+&#x20; <img src="docs/images/wave-planner1.png" width="100%" alt="Order Batching Simulation">
+</p>
+<p align="center"><em>Figure 5 — Order batching and wave planning simulation.</em></p>
 
 ### 4. Picking Route Optimisation
 
@@ -98,14 +98,14 @@ The objective is to reduce unnecessary movement and minimise the total walking d
 
 Picking wave planning and warehouse route visualisation.
 
-\<p align="center">   \<img src="docs/images/wave-planner.png" width="100%" alt="Picking Wave Planning"> \</p> \<p align="center">\<em>Figure 6 — Picking wave planning and warehouse route visualisation.\</em>\</p>
+<p align="center">   <img src="docs/images/wave-planner.png" width="100%" alt="Picking Wave Planning"> </p> <p align="center"><em>Figure 6 — Picking wave planning and warehouse route visualisation.</em></p>
 
 **Wave Picking Animation**
 
-\<p align="center">
-&#x20; \<img src="static/img/wave_picking.gif" width="100%" alt="Wave Picking Animation">
-\</p>
-\<p align="center">\<em>Figure 7 — Wave Picking Animation: Visualisation of the picking process.\</em>\</p>
+<p align="center">
+&#x20; <img src="static/img/wave_picking.gif" width="100%" alt="Wave Picking Animation">
+</p>
+<p align="center"><em>Figure 7 — Wave Picking Animation: Visualisation of the picking process.</em></p>
 
 ### 5. Performance Analysis
 
@@ -133,10 +133,10 @@ The objective is to support better warehouse storage allocation by identifying h
 
 The application includes an ABC slotting module to support inventory classification and storage allocation analysis.
 
-\<p align="center">
-&#x20; \<img src="docs/images/slotting.png" width="100%" alt="ABC Slotting Optimisation">
-\</p>
-\<p align="center">\<em>Figure 8 — ABC Slotting Optimisation.\</em>\</p>
+<p align="center">
+&#x20; <img src="docs/images/slotting.png" width="100%" alt="ABC Slotting Optimisation">
+</p>
+<p align="center"><em>Figure 8 — ABC Slotting Optimisation.</em></p>
 
 ## 👷 Experiment 3 — Labour Planning
 
@@ -144,15 +144,15 @@ Labour planning is essential for balancing workforce availability and warehouse 
 
 This module provides analytical support for workforce planning and helps evaluate labour requirements based on operational parameters.
 
-\<p align="center">
-&#x20; \<img src="docs/images/labour-planning.png" width="100%" alt="Labour Planning">
-\</p>
-\<p align="center">\<em>Figure 9 — Labour Planning Module.\</em>\</p>
+<p align="center">
+&#x20; <img src="docs/images/labour-planning.png" width="100%" alt="Labour Planning">
+</p>
+<p align="center"><em>Figure 9 — Labour Planning Module.</em></p>
 
-\<p align="center">
-&#x20; \<img src="docs/images/labour-planning1.png" width="100%" alt="Labour Planning Analysis">
-\</p>
-\<p align="center">\<em>Figure 10 — Labour Planning Analysis.\</em>\</p>
+<p align="center">
+&#x20; <img src="docs/images/labour-planning1.png" width="100%" alt="Labour Planning Analysis">
+</p>
+<p align="center"><em>Figure 10 — Labour Planning Analysis.</em></p>
 
 ## 📊 Experiment 4 — Business KPIs
 
@@ -160,20 +160,20 @@ Operational performance indicators provide visibility into warehouse efficiency 
 
 The Business KPIs module provides analytical views of warehouse performance.
 
-\<p align="center">
-&#x20; \<img src="docs/images/business-kpis.png" width="100%" alt="Business KPIs Dashboard">
-\</p>
-\<p align="center">\<em>Figure 11 — Business KPIs Dashboard.\</em>\</p>
+<p align="center">
+&#x20; <img src="docs/images/business-kpis.png" width="100%" alt="Business KPIs Dashboard">
+</p>
+<p align="center"><em>Figure 11 — Business KPIs Dashboard.</em></p>
 
-\<p align="center">   \<img src="docs/images/business-kpis1.png" width="100%" alt="Business KPIs Analysis"> \</p> \<p align="center">\<em>Figure 12 — Business KPIs Analysis.\</em>\</p>
+<p align="center">   <img src="docs/images/business-kpis1.png" width="100%" alt="Business KPIs Analysis"> </p> <p align="center"><em>Figure 12 — Business KPIs Analysis.</em></p>
 
-\<p align="center">   \<img src="docs/images/business-kpis2.png" width="100%" alt="Business KPIs Visualisation"> \</p> \<p align="center">\<em>Figure 13 — Business KPIs Visualisation.\</em>\</p>
+<p align="center">   <img src="docs/images/business-kpis2.png" width="100%" alt="Business KPIs Visualisation"> </p> <p align="center"><em>Figure 13 — Business KPIs Visualisation.</em></p>
 
 ## 🌍 Algerian Logistics Network
 
 The project includes a visualisation of a synthetic Algerian logistics network to explore geographical relationships and logistics operations.
 
-\<p align="center">   \<img src="docs/images/network.png" width="100%" alt="Algerian Logistics Network"> \</p> \<p align="center">\<em>Figure 14 — Algerian Logistics Network Visualisation.\</em>\</p>
+<p align="center">   <img src="docs/images/network.png" width="100%" alt="Algerian Logistics Network"> </p> <p align="center"><em>Figure 14 — Algerian Logistics Network Visualisation.</em></p>
 
 ## 🇩🇿 Synthetic Algerian Dataset
 
