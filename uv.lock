@@ -1006,7 +1006,7 @@ wheels = [
 ]
 
 [[package]]
-name = "picking-route"
+name = "warehouse-control-tower"
 version = "1.0.0"
 source = { virtual = "." }
 dependencies = [
