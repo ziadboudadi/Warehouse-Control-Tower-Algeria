@@ -1,11 +1,14 @@
 [project]
-name = "picking-route"
+name = "warehouse-control-tower"
 version = "1.0.0"
 description = "Streamlit app to improve warehouse productivity by simulating order batching and picking-route optimisation (Single Picker Routing Problem)"
 readme = "README.md"
 license = { file = "LICENSE" }
 authors = [
     { name = "Samir Saci" },
+]
+maintainers = [
+    { name = "Ziad Boudadi" },
 ]
 requires-python = ">=3.11"
 keywords = [
@@ -41,9 +44,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/samirsaci/picking-route"
-Repository = "https://github.com/samirsaci/picking-route"
-"Blog article" = "https://www.samirsaci.com/improve-warehouse-productivity-using-order-batching-with-python/"
+Homepage = "https://github.com/ziadboudadi/Warehouse-Control-Tower-Algeria"
+Repository = "https://github.com/ziadboudadi/Warehouse-Control-Tower-Algeria"
+"Original inspiration" = "https://www.samirsaci.com/improve-warehouse-productivity-using-order-batching-with-python/"
 
 [dependency-groups]
 dev = [
