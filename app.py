@@ -72,7 +72,7 @@ DEFAULT_THRESHOLD = 35                      # clustering: max walking distance b
 DATA_DIR = Path("static/in")
 DATE_FMT = "%d/%m/%Y"
 # Security: set ENABLE_DB_TAB=0 on any public server (the PostgreSQL form lets visitors make the server connect to a host)
-ENABLE_DB_TAB = os.getenv("ENABLE_DB_TAB", "1") == "1"
+ENABLE_DB_TAB = os.getenv("ENABLE_DB_TAB", "0") == "1"
 # Layout presets per dataset tag (Y_LOW, Y_HIGH, clustering threshold). brandt_setif zone size is an assumption.
 LAYOUT_PRESETS = {"dz": (5.5, 50.0, 35), "brandt_setif": (5.5, 105.0, 60)}
 REQUIRED_COLUMNS = ["DATE", "OrderNumber", "SKU", "PCS", "Coord"]   # columns used by the simulations
